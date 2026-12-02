@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="swerve-module-grader" version="0.1.0">
-         <artifact name="swerve-module-grader-0.1.0.jar"><sha256 value="ccc1dc6d0f819bef6f3bc1cd04b7d04e86c394a5049af0e8dc16ee7bedffa9d3"/></artifact>
+      <component group="dev.codeblvd" name="swerve-module-grader" version="0.1.1">
+         <artifact name="swerve-module-grader-0.1.1.jar"><sha256 value="eaa5d4d502fdadf516d0dbabaa457389977c0746e94a7d87050c5ed136403fed"/></artifact>
       </component>
    </components>
 </verification-metadata>
