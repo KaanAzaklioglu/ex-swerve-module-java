@@ -6,6 +6,10 @@ Swerve module CAD: Codeblvd Swerve Module (self-made), CC BY 4.0 (creativecommon
 
 Make one simulated swerve module turn to a commanded direction by the shortest way and drive at a commanded speed. You write the control code in `SwerveModule.setDesired`; a hidden grader drives it through several situations and gives you a score out of 100. Every 20 ms the grader hands you a `SwerveModuleVelocity`: a wheel speed in metres per second and a module angle as a `Rotation2d`. Speeds are in metres per second and angles in radians: 0 points along the robot and a positive angle turns the module counter-clockwise seen from above.
 
+## The real game
+
+The replay CAD is one coaxial swerve module on the corner of a chassis: two motors on top (one drives, one steers), a red steering gear, and a fork that carries a 4 in wheel. The orange ring on the carpet is a Note from FRC 2024 CRESCENDO, 14 in across, for scale. The small orange wedge on the fork shows which way the module points.
+
 ## What is in this project
 
 | Path | What it is |
